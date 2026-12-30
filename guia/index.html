@@ -65,10 +65,11 @@ footer{background:#0b0d0b;color:#c4cdbd;font-size:15px}
 <header class="top band">
 <div class="in">
 <h1>Guia do AnyDashboard</h1>
-<p>Um dashboard próprio para o Xbox 360 com RGH ou JTAG e para o emulador Any360. São sete temas, e cada um traz o seletor de jogos e as trocas de tela do dashboard em que se baseia. Aurora e Freestyle 3 estão em <a style="color:#b6e35a" href="#temas">Temas</a>, prontos para baixar.</p>
+<p>Um dashboard próprio para o Xbox 360 com RGH ou JTAG e para o emulador Any360. São oito temas, e cada um traz o seletor de jogos e as trocas de tela do dashboard em que se baseia. Aurora, Freestyle 3 e Xbox Original estão em <a style="color:#b6e35a" href="#temas">Temas</a>, prontos para baixar.</p>
 <div class="blades" id="blades">
 <button style="background:#17857a" aria-pressed="true"><img src="img/aurora.jpg" alt="Tema Aurora: capas em fila sobre luzes azuis e roxas, com o reflexo no chão"><b>Aurora</b></button>
 <button style="background:#c97a08" aria-pressed="false"><img src="img/freestyle.jpg" alt="Tema Freestyle 3: quadros azuis e laranja em fila sobre um chão laranja"><b>Freestyle 3</b></button>
+<button style="background:#1c6b16" aria-pressed="false"><img src="img/original.jpg" alt="Tema Xbox Original: uma esfera verde e amarela acesa, ligada por cabos aos botões do menu"><b>Xbox Original</b></button>
 <button style="background:#4f9f35" aria-pressed="false"><b>Blades</b></button>
 <button style="background:#7d9a12" aria-pressed="false"><b>NXE</b></button>
 <button style="background:#3f8f1f" aria-pressed="false"><b>Kinect</b></button>
@@ -83,8 +84,8 @@ footer{background:#0b0d0b;color:#c4cdbd;font-size:15px}
 </div></nav>
 
 <section class="band pane" id="temas"><div class="in">
-<h2>Baixe os temas Aurora e Freestyle 3</h2>
-<p>Estes dois podem ser baixados aqui porque os fundos, os ícones e os sons deles foram desenhados para o AnyDashboard, com as medidas e os movimentos dos dashboards originais.</p>
+<h2>Baixe os temas livres</h2>
+<p>Estes três podem ser baixados aqui porque os fundos, os ícones e os sons deles foram desenhados para o AnyDashboard, com as medidas e os movimentos dos dashboards originais.</p>
 <div class="two">
 <div>
 <figure><img src="img/aurora-ajustes.jpg" alt="Configurações no tema Aurora: painel branco com coluna cinza e o item escolhido em verde-água"><figcaption>As configurações no Aurora. Imagem de emulador.</figcaption></figure>
@@ -98,6 +99,12 @@ footer{background:#0b0d0b;color:#c4cdbd;font-size:15px}
 <p>Canais na vertical e quadros azuis e laranja em fila. Em <strong>Meus jogos</strong>, as capas ficam viradas para o centro, como num corredor. Direita e esquerda andam pelas capas; cima, baixo, <kbd>LB</kbd> e <kbd>RB</kbd> trocam a coleção.</p>
 <a class="get" href="baixar/AnyDashboard-tema-Freestyle-3.zip" download>Baixar Freestyle 3 (642 KB)</a>
 </div>
+<div>
+<figure><img src="img/original-ajustes.jpg" alt="Configurações no tema Xbox Original: lista em vidro verde-escuro e, ao lado, um ícone grande dentro de uma lente redonda"><figcaption>As configurações no Xbox Original. Imagem de emulador.</figcaption></figure>
+<h3>Xbox Original</h3>
+<p>A tela verde do primeiro Xbox: a esfera acesa gira dentro das cascas de vidro, e cada linha do menu tem a sua cápsula. Cima e baixo escolhem, <kbd>A</kbd> entra na categoria e <kbd>B</kbd> volta para a esfera. Nas páginas, a capa do jogo aparece dentro da lente. Foi redesenhado do zero e traz a sua própria letra. Precisa do AnyDashboard 1.3.</p>
+<a class="get" href="baixar/AnyDashboard-tema-Xbox-Original.zip" download>Baixar Xbox Original (2,4 MB)</a>
+</div>
 </div>
 <h3>Como instalar um tema</h3>
 <ol>
@@ -105,10 +112,10 @@ footer{background:#0b0d0b;color:#c4cdbd;font-size:15px}
 <li>Copie essa pasta por cima da <code>Temas</code> que fica ao lado do <code>default.xex</code>, por FTP ou pendrive. Os outros temas não são tocados.</li>
 <li>No AnyDashboard, abra <strong>Configurações &gt; Aparência &gt; Tema</strong> e escolha.</li>
 </ol>
-<p>Estes temas precisam do AnyDashboard 1.2 ou mais novo.</p>
+<p>Aurora e Freestyle 3 precisam do AnyDashboard 1.2 ou mais novo; o Xbox Original, do 1.3.</p>
 <!--site--><h3>Ainda não tem o AnyDashboard?</h3>
-<p>Este zip traz o programa, os dois temas, os plugins de exemplo e este guia.</p>
-<a class="get" href="baixar/AnyDashboard-publico.zip" download>Baixar AnyDashboard 1.2 (3,3 MB)</a><!--/site-->
+<p>Este zip traz o programa, os três temas, os plugins de exemplo e este guia.</p>
+<a class="get" href="baixar/AnyDashboard-publico.zip" download>Baixar AnyDashboard 1.3 (8,3 MB)</a><!--/site-->
 <h3>Blades, NXE, Kinect e Metro</h3>
 <p>Estes não têm download: usam a arte da Microsoft. Eles são montados no seu PC, a partir dos dashboards que você já tem.</p>
 </div></section>
@@ -163,7 +170,7 @@ plugin3 = Hdd:\AnyDashboard\AnyDashGuia.xex</code></pre>
 
 <section class="band" id="jogos"><div class="in">
 <h2>Cada tema tem o próprio seletor de jogos</h2>
-<p>Blades mostra uma lista com abas e um cartão do jogo. NXE e Kinect põem os grupos em painéis, um atrás do outro. Os dois Metro mostram uma grade de capas. No Aurora há uma fila de capas no início e uma lista com a capa ao lado; no Freestyle 3, as capas ficam viradas para o centro. O <em>My Games</em> original do Metro é um aplicativo que só abre pela internet, então essa grade é uma aproximação.</p>
+<p>Blades mostra uma lista com abas e um cartão do jogo. NXE e Kinect põem os grupos em painéis, um atrás do outro. Os dois Metro mostram uma grade de capas. No Aurora há uma fila de capas no início e uma lista com a capa ao lado; no Freestyle 3, as capas ficam viradas para o centro. No Xbox Original, a lista fica à esquerda e a capa aparece numa lente redonda. O <em>My Games</em> original do Metro é um aplicativo que só abre pela internet, então essa grade é uma aproximação.</p>
 
 <div class="two">
 <div>
@@ -376,7 +383,7 @@ end)</code></pre>
 </tbody></table></div>
 </div></section>
 
-<footer class="band"><div class="in"><p>Projeto independente, sem ligação com a Microsoft. Xbox 360 é marca dela. As imagens desta página foram tiradas do emulador Any360. Aurora é da Team Phoenix e Freestyle Dash é da Team FSD; os temas com esses nomes são homenagens, sem ligação com elas. Os temas montados no PC a partir dos dashboards originais usam a arte deles: não os redistribua.</p></div></footer>
+<footer class="band"><div class="in"><p>Projeto independente, sem ligação com a Microsoft. Xbox 360 é marca dela. As imagens desta página foram tiradas do emulador Any360. Aurora é da Team Phoenix e Freestyle Dash é da Team FSD; os temas com esses nomes são homenagens, sem ligação com elas, assim como o Xbox Original, que não usa nenhum arquivo da Microsoft. Os temas montados no PC a partir dos dashboards originais usam a arte deles: não os redistribua.</p></div></footer>
 <script>
 {
 const all=[...document.querySelectorAll('#blades button')];
