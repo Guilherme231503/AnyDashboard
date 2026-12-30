@@ -1,4 +1,4 @@
-serie = 1
+serie = 2
 
 [aurora]
 tipo = tema
@@ -12,3 +12,16 @@ sha256 = 5473deff2eefbbcc65d81150205f0f3c1cae1895b1722c689849f738652d3390
 pasta = Aurora
 capa = 03fd87a5a5a0a599f9b1050feb964145851739e8553d4bb571ffdaca9062454f
 fundo = 84b965278d4d43048d3398512c5c8ee40740e111c9205440aa403006c25996a8
+
+[blades]
+tipo = tema
+nome = Blades
+autor = Vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = p8h490gijvgimaj
+tamanho = 2795144
+sha256 = 3e5ad22c1c64e1ec86855f4f7152521fb888d0a04bb5e78bf05a2fa351676003
+pasta = Blades
+capa = f20b015d356030946306f25ffc92f1065cf7a04a034463c13c4c1e3b329dd27c
+fundo = 650857764cac1c6135f99be34355697d87e06b64489ef64336740bb8407df219
