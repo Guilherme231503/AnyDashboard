@@ -1,4 +1,4 @@
-serie = 2
+serie = 3
 
 [aurora]
 tipo = tema
@@ -25,3 +25,16 @@ sha256 = 3e5ad22c1c64e1ec86855f4f7152521fb888d0a04bb5e78bf05a2fa351676003
 pasta = Blades
 capa = f20b015d356030946306f25ffc92f1065cf7a04a034463c13c4c1e3b329dd27c
 fundo = 650857764cac1c6135f99be34355697d87e06b64489ef64336740bb8407df219
+
+[freestyle-3]
+tipo = tema
+nome = Freestyle 3
+autor = Vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = sbmohn4e0ckuyiz
+tamanho = 1774491
+sha256 = b162278670957a87fb74db884f37937f8838a3e3248dc9ae52e404ce23366cd2
+pasta = Freestyle 3
+capa = 12d2d89a8d6a5e8bac17bd7d2690937aa438b22eddc0cb64f7d7581c01369eb1
+fundo = 50366bea26a6e59cfe35fdee7be1d779f307156a8db53e4d8f1bf2c6a97306e1
