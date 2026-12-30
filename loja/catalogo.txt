@@ -1,4 +1,4 @@
-serie = 6
+serie = 7
 
 [aurora]
 tipo = tema
@@ -116,3 +116,68 @@ sha256 = ac3e3b30232755011b818b5e833db961a6e3961a6507e324dfd7355f00c5a552
 pasta = NXE
 capa = 79cd7d74aff33edb540872ff88666268c05ecec501f917db4dc778317e4f2145
 fundo = 6023b8e71fa468dc3b9272fcf206cce264014c32f74ab3911f608efec24f3782
+
+[playstation-3]
+tipo = tema
+nome = PlayStation 3
+autor = vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = w3b37kz6nrp0lfj
+tamanho = 765553
+sha256 = 86b48f33fe218e6ff744c70cb0dcf1daac59e5e8b272430ad3b010dc606e4e3c
+pasta = PlayStation 3
+capa = 1af0d6988f61bbd0928744f329127e8040d0fe774d12e2320aa8e80099399f98
+fundo = 5dbce4befd55aadfe0bb6a053d5e9e9f9c01f327f53287012b9f882b3cf89523
+
+[playstation-4]
+tipo = tema
+nome = PlayStation 4
+autor = Vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = n2izu8t783o9xr8
+tamanho = 1001895
+sha256 = b69e474455fd98d4d2979a95cfc366bebe10f510c853c9ca84a770018e6704fa
+pasta = PlayStation 4
+capa = 8f3fd51ec207ba603dcd6ff2348fea060afbcb137070d8eb431474a68c4c9532
+fundo = 43ca43d23c1ce4fe9bde5edce33f9f6ea6049f85286f68bfdbd3c0d223053122
+
+[playstation-5]
+tipo = tema
+nome = PlayStation 5
+autor = Vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = 7y93mfcdiuzx761
+tamanho = 1025661
+sha256 = 67c261300b35d221479ad64de4b268975abe8d07f27265e1013877dd97544eed
+pasta = PlayStation 5
+capa = ebaaf7b698ced28138cafa1f8cb1a08001dee1ca21dc3cbeec3b1926d0f8739b
+fundo = 1d04703abc79a192e956f20c940a8c4b48cde2d615d49838aabbdba82fa1ca55
+
+[ps-vita]
+tipo = tema
+nome = PS Vita
+autor = Vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = 03lodg50gw8yp2n
+tamanho = 1262020
+sha256 = 3959bec85f2eb53e272bde80f402ef952a4724d179c8e12074987aad9876257f
+pasta = PS Vita
+capa = e40629c7ac94977deabf0031b98cf2dcbcee7de5273c4340056d949e50901313
+fundo = d6860cefae1f05a21a952d18f56e0328c2130eae7f1e84423414eeba7a4ee7fc
+
+[psp]
+tipo = tema
+nome = PSP
+autor = Vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = it3pzh02tu2vr7x
+tamanho = 900852
+sha256 = 9d836dc811c8ddaa2c792942a61ddb3320392e05eff687f9bed64b70902b2422
+pasta = PSP
+capa = 7c8491b9805cf5b59d4777d7161889b62d6ac10f8ea87d18d76d3780397c79c5
+fundo = 8468b01c5ef89b7a4e9a2df3e36453a839e94160779da4af56fa014f247bb21e
