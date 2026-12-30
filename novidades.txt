@@ -1,3 +1,8 @@
+# 1.3
+Tema Xbox Original: a esfera verde acesa dentro das cascas de vidro, o menu ligado por cabos e a capa do jogo numa lente redonda.
+Ao abrir uma categoria, a câmera entra na esfera; B volta para ela.
+Um tema agora pode trazer a sua própria letra.
+
 # 1.2
 Tema Aurora: a fila de capas com reflexo, as luzes que se movem no fundo e as configurações no painel branco.
 Tema Freestyle 3: quadros azuis e laranja, e as capas viradas para o centro em Meus jogos.
