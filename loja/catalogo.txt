@@ -1,4 +1,4 @@
-serie = 5
+serie = 6
 
 [aurora]
 tipo = tema
@@ -77,3 +77,42 @@ sha256 = faec3fda6022cd30a1f667c3ce913227dfc938a9733aa16a56c238cb5a3876ad
 pasta = Metro V2
 capa = f81a5f606090bce7088005f29221f92d2a988219d1e618ffa4bebe5482ceac02
 fundo = 2aa37acf81d96e557a0cbed35b36b81b920c8618e1ca7bd1bf41328258c8c4e4
+
+[nintendo-switch]
+tipo = tema
+nome = Nintendo Switch
+autor = Vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = 92tuxup2debt8xm
+tamanho = 266232
+sha256 = f7a118806a8cc8230670eb1c6596f80a6644dd5b32cf1aa41d959caefac38856
+pasta = Nintendo Switch
+capa = a67ae578e8778349976147f549f5665668d73ef3c41876e150c221dca995adeb
+fundo = c50a0bb1f3d47b001f225a230b9884016081429904024d4ce6f87acd0d2b088c
+
+[nintendo-wii]
+tipo = tema
+nome = Nintendo Wii
+autor = Vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = 01mwe3velvpnur7
+tamanho = 402966
+sha256 = 4a13f9ea178336c44aec014ca0c14466f1e9ce5a5b2e2ec21d3840f94ef81a2f
+pasta = Nintendo Wii
+capa = 7da81af995e5164a5ed70f32be685bf53f334cc2e059bde0d8e5961a808741e6
+fundo = 3d0ef5c51b56c7c7dc98bf86229b591361e5ee279b790749815db4424f1b42a1
+
+[nxe]
+tipo = tema
+nome = NXE
+autor = Vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = y50iajhh6vu5m2y
+tamanho = 1639808
+sha256 = ac3e3b30232755011b818b5e833db961a6e3961a6507e324dfd7355f00c5a552
+pasta = NXE
+capa = 79cd7d74aff33edb540872ff88666268c05ecec501f917db4dc778317e4f2145
+fundo = 6023b8e71fa468dc3b9272fcf206cce264014c32f74ab3911f608efec24f3782
