@@ -1,3 +1,12 @@
+# 1.6
+Tema PlayStation 3: as duas filas que se cruzam sobre uma onda de luz, com uma cor para cada mês.
+Tema PlayStation 4: a fila de quadros sobre o azul, com os atalhos no alto.
+Tema PlayStation 5: a arte do jogo toma a tela, com os quadros pequenos em cima e os cartões do sistema embaixo.
+Tema PSP: ícones grandes, a cor do mês e o relógio com a bateria.
+Tema PS Vita: bolhas que boiam; um jogo abre a página dele antes de começar.
+Os cinco têm o próprio seletor de jogos, a própria loja, as próprias boas-vindas e a própria escolha de usuário.
+Correção: a lista e as capas da loja não somem mais quando o AnyDashboard limpa as miniaturas.
+
 # 1.5
 Loja: temas e programas grátis, com capa e descrição, baixados e instalados pelo próprio AnyDashboard. Em cada tema ela tem outra cara.
 Escolha de usuário ao abrir: uma tela própria em cada tema. Em Configurações > Aparência dá para perguntar sempre ou entrar com um perfil fixo.
