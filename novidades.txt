@@ -1,3 +1,10 @@
+# 1.7
+Senha por conta: quatro números, cada um num botão do controle. Conta > Senha (PIN). Uma conta também pode ficar sem senha.
+Cada usuário com o seu: tema, opções de tela, favoritos, tempo de jogo e plugins mudam com quem entra. As configurações do console continuam valendo para todos.
+Retrospectiva: o seu ano em jogos, com horas, jogo do ano, meses, horários e conquistas. Conta > Retrospectiva.
+Modo desenvolvedor: aperte A sete vezes na versão, em Configurações > Informações do sistema. Traz um terminal de verdade, que também abre no PC pela rede, painel de desempenho, teste do controle e relatório.
+Modo compatível: abre numa tela preta, sem tema nem plugins. Para usar uma vez só, segure LB e RB ao abrir.
+
 # 1.6
 Tema PlayStation 3: as duas filas que se cruzam sobre uma onda de luz, com uma cor para cada mês.
 Tema PlayStation 4: a fila de quadros sobre o azul, com os atalhos no alto.

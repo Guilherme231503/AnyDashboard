@@ -89,7 +89,7 @@ footer{background:#0b0d0b;color:#c4cdbd;font-size:15px}
 </header>
 <div class="warn"><span>Todas as imagens desta página foram tiradas de um emulador (Any360), não de um Xbox 360 de verdade. No console a aparência e a velocidade podem ser diferentes.</span></div>
 <nav aria-label="Partes do guia"><div>
-<a href="#temas">Temas</a><a href="#instalar">Instalar</a><a href="#controles">Controles</a><a href="#jogos">Jogos</a><a href="#imagens">Capas</a><a href="#arquivos">Arquivos</a><a href="#loja">Loja</a><a href="#config">Configurações</a><a href="#avisos">Avisos</a><a href="#atualizar">Atualizar</a><a href="#plugins">Fazer plugins</a><a href="#problemas">Problemas</a>
+<a href="#temas">Temas</a><a href="#instalar">Instalar</a><a href="#controles">Controles</a><a href="#jogos">Jogos</a><a href="#imagens">Capas</a><a href="#arquivos">Arquivos</a><a href="#loja">Loja</a><a href="#usuarios">Contas e senha</a><a href="#retrospectiva">Retrospectiva</a><a href="#config">Configurações</a><a href="#avisos">Avisos</a><a href="#atualizar">Atualizar</a><a href="#plugins">Fazer plugins</a><a href="#dev">Desenvolvedor</a><a href="#problemas">Problemas</a>
 </div></nav>
 
 <section class="band pane" id="temas"><div class="in">
@@ -185,7 +185,7 @@ footer{background:#0b0d0b;color:#c4cdbd;font-size:15px}
 <p>Aurora e Freestyle 3 precisam do AnyDashboard 1.2 ou mais novo; o Xbox Original, do 1.3; Xbox Series, Switch, Wii e Windows 8, do 1.4; os cinco de PlayStation, do 1.6.</p>
 <!--site--><h3>Ainda não tem o AnyDashboard?</h3>
 <p>Este zip traz o programa, os doze temas, os plugins de exemplo e este guia.</p>
-<a class="get" href="baixar/AnyDashboard-publico.zip" download>Baixar AnyDashboard 1.6 (13,0 MB)</a><!--/site-->
+<a class="get" href="baixar/AnyDashboard-publico.zip" download>Baixar AnyDashboard 1.7 (13,3 MB)</a><!--/site-->
 <h3>Blades, NXE, Kinect e Metro</h3>
 <p>Estes não têm download: usam a arte da Microsoft. Eles são montados no seu PC, a partir dos dashboards que você já tem.</p>
 </div></section>
@@ -328,6 +328,30 @@ ftp_senha = outra_senha</code></pre>
 </div>
 <figure><img src="img/usuarios.jpg" alt="Escolha de usuário no tema Nintendo Wii: fotos redondas de quatro perfis"><figcaption>A escolha de usuário no tema Nintendo Wii. Imagem de emulador.</figcaption></figure>
 </div>
+<div class="two">
+<div>
+<h3>O que é de cada um</h3>
+<p>Ao trocar de usuário, mudam também o tema, as animações, os sons, os favoritos, o tempo de jogo, os plugins ligados e os valores deles. Pastas de jogos, margem da TV, rede e as configurações do console valem para todos. Sem ninguém conectado, vale o que é do console.</p>
+<p>Na primeira vez, quem entrar primeiro fica com o tempo de jogo e a contagem que já existiam, porque eles não eram separados por usuário. Os outros começam do zero, mas com os mesmos favoritos.</p>
+</div>
+<div>
+<h3>Senha por conta</h3>
+<p>Abra <strong>Conta &gt; Senha (PIN)</strong> e escolha quatro números. Cada um é um botão: 1 a 4 são o direcional (esquerda, cima, direita, baixo), 5 é <kbd>RB</kbd>, 6 é <kbd>RT</kbd>, 7 é <kbd>LB</kbd>, 8 é <kbd>LT</kbd>, 9 é <kbd>Y</kbd> e 0 é <kbd>X</kbd>. <kbd>B</kbd> apaga. Uma conta também pode ficar sem senha.</p>
+<p>Ela é pedida ao escolher a conta e ao abrir o AnyDashboard. Depois de cinco erros é preciso esperar 30 segundos. No console, voltar de um jogo não pede de novo; no Any360, pede.</p>
+<p>A senha protege a conta dentro do AnyDashboard. Ela não esconde os arquivos nem impede a entrada pelo Guia da Microsoft. Se esquecer, apague pelo PC o arquivo <code>senha.ini</code> na pasta <code>Usuarios</code>, dentro da pasta com o número da conta.</p>
+</div>
+</div>
+<figure style="max-width:760px"><img src="img/senha.jpg" alt="Tela da senha no tema PlayStation 4: a foto do usuário, quatro quadros e uma tabela com os números e o botão de cada um"><figcaption>A senha no tema PlayStation 4. Imagem de emulador.</figcaption></figure>
+</div></section>
+
+<section class="band pane" id="retrospectiva"><div class="in">
+<h2>A Retrospectiva conta o seu ano em jogos</h2>
+<p>Abra <strong>Conta &gt; Retrospectiva</strong> ou o menu rápido (<kbd>START</kbd>). São telas que se passam com <kbd>A</kbd>: horas jogadas, jogo do ano, os cinco mais jogados, mês a mês, a sua hora de jogar e as conquistas. Na última, <kbd>X</kbd> guarda a imagem em <code>Capturas</code>. <kbd>Y</kbd> mostra outro ano.</p>
+<div class="two">
+<figure><img src="img/retrospectiva.jpg" alt="Retrospectiva no tema Nintendo Switch: a capa do jogo do ano e o tempo de jogo"><figcaption>O jogo do ano. Imagem de emulador; os jogos e os números são inventados.</figcaption></figure>
+<figure><img src="img/retrospectiva-jogos.jpg" alt="Os cinco jogos mais jogados, com uma barra para cada um"><figcaption>Os mais jogados. Imagem de emulador; os jogos e os números são inventados.</figcaption></figure>
+</div>
+<p>O AnyDashboard anota cada partida quando você volta do jogo, na pasta da sua conta. Nada é enviado para a internet. Partidas com menos de 20 segundos ou mais de 12 horas não contam. Se o console for desligado dentro do jogo, o tempo vai até você abrir o AnyDashboard de novo. O que foi jogado antes da versão 1.7 entra só como total, sem mês nem hora.</p>
 </div></section>
 
 <section class="band pane" id="config"><div class="in">
@@ -339,7 +363,7 @@ ftp_senha = outra_senha</code></pre>
 <tr><td>Console</td><td>Idioma e região, tela, som, relógio, desligamento, Kinect e teclado, padrões de jogo do perfil</td></tr>
 <tr><td>Biblioteca</td><td>Pastas de jogos, filtro e ordem</td></tr>
 <tr><td>Plugins</td><td>Ligar, desligar, recarregar e configurar cada um</td></tr>
-<tr><td>Conta</td><td>Entrar, trocar de perfil, sair e escolher quem entra ao ligar</td></tr>
+<tr><td>Conta</td><td>Entrar, trocar de perfil, sair, escolher quem entra ao ligar, senha e Retrospectiva</td></tr>
 <tr><td>Armazenamento</td><td>Jogos salvos, conteúdo extra e atualizações</td></tr>
 <tr><td>Ferramentas</td><td>Espaço em disco, exportar a lista de jogos, limpar a biblioteca, bandeja do DVD, FTP, opções do DashLaunch, imagens que faltam, capturas, temperaturas, verificação de pastas e registro</td></tr>
 <tr><td>Atualização</td><td>Versão nova, novidades e volta à versão anterior</td></tr>
@@ -483,6 +507,36 @@ end)</code></pre>
 <p>A linguagem é Lua 5.2, sem corrotinas, <code>io</code> e <code>os</code>. Na primeira vez que um plugin pede um site, o dashboard mostra o nome do site e pergunta; a resposta vale até o programa fechar. O console não confere o certificado do servidor, então não use senhas num plugin. A lista completa está em <code>Plugins\LEIA-ME.md</code>. Um plugin pode ler e apagar arquivos do console, então instale só os de quem você confia.</p>
 </div></section>
 
+<section class="band" id="dev"><div class="in">
+<h2>O modo desenvolvedor tem um terminal de verdade</h2>
+<div class="two">
+<div>
+<p>Em <strong>Configurações &gt; Informações do sistema</strong>, aperte <kbd>A</kbd> sete vezes na linha <strong>AnyDashboard</strong>. Aparece a página <strong>Configurações &gt; Desenvolvedor</strong>:</p>
+<ul>
+<li><strong>Terminal:</strong> comandos sobre os arquivos do console.</li>
+<li><strong>Modo compatível:</strong> o AnyDashboard abre numa tela preta, sem tema, plugins nem animações.</li>
+<li><strong>Painel de desempenho:</strong> quadros por segundo, memória e desenhos, em qualquer tela.</li>
+<li><strong>Recarregar tema e plugins:</strong> lê os arquivos de novo sem reiniciar.</li>
+<li><strong>Testar o controle</strong>, <strong>Fim do registro</strong> e <strong>Gerar relatório</strong>.</li>
+</ul>
+</div>
+<figure><img src="img/terminal.jpg" alt="Terminal: tela preta com comandos em verde e o resultado deles em branco"><figcaption>O terminal. Imagem de emulador.</figcaption></figure>
+</div>
+<h3>O terminal</h3>
+<p><kbd>A</kbd> escreve, <kbd>X</kbd> mostra os comandos, <kbd>LB</kbd> e <kbd>RB</kbd> andam pelo histórico e <kbd>B</kbd> sai. <code>ajuda</code> lista tudo.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Para</th><th>Comandos</th></tr></thead>
+<tbody>
+<tr><td>Arquivos</td><td><code>ls cd pwd cat head tail hex cp mv rm mkdir touch edit find grep stat du df sha256</code></td></tr>
+<tr><td>Rede</td><td><code>ip get rede</code></td></tr>
+<tr><td>AnyDashboard</td><td><code>tema plugins plugin recarregar config usuario jogos abrir log lua sh</code></td></tr>
+<tr><td>Console</td><td><code>mem temp ver data xconfig energia</code></td></tr>
+</tbody></table></div>
+<p>Os dispositivos são <code>hdd:</code>, <code>usb0:</code>, <code>usb1:</code>, <code>usb2:</code>, <code>dvd:</code> e <code>dash:</code>. Dá para juntar comandos (<code>a ; b</code>), passar o resultado adiante (<code>log 50 | grep erro</code>) e escrever num arquivo (<code>ls &gt; lista.txt</code>). <code>rm</code> apaga de vez e pede um <code>s</code> antes.</p>
+<h3>Digitar pelo PC</h3>
+<p>Com o terminal aberto, o comando <code>rede</code> mostra um endereço e um código de seis números. No PC, na mesma rede, use <code>telnet endereço 2323</code> ou o PuTTY no modo Raw, e digite o código. A conexão não é cifrada: use só na rede de casa. A porta fecha quando você sai do terminal ou depois de cinco códigos errados.</p>
+</div></section>
+
 <section class="band pane" id="problemas"><div class="in">
 <h2>Se algo não funcionar</h2>
 <div class="scroll"><table class="stack">
@@ -494,6 +548,7 @@ end)</code></pre>
 <tr><td>Um jogo não aparece</td><td>Confira a pasta em <strong>Biblioteca</strong>, e veja se ele está oculto ou se há um filtro ligado</td></tr>
 <tr><td>A atualização diz que não há nada publicado</td><td>O nome do repositório está errado, ou ele é privado</td></tr>
 <tr><td>Uma opção impede de abrir</td><td>Apague o <code>config.ini</code> por FTP ou pendrive: tudo volta ao padrão, e os jogos e as capas ficam</td></tr>
+<tr><td>Um tema ou plugin não deixa abrir</td><td>Segure <kbd>LB</kbd> e <kbd>RB</kbd> enquanto o AnyDashboard abre: ele entra uma vez sem tema e sem plugins</td></tr>
 <tr><td>O dashboard fecha sozinho</td><td>O motivo fica em <code>dash.log</code>, na pasta do AnyDashboard</td></tr>
 </tbody></table></div>
 </div></section>
