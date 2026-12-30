@@ -1,4 +1,4 @@
-serie = 3
+serie = 4
 
 [aurora]
 tipo = tema
@@ -38,3 +38,16 @@ sha256 = b162278670957a87fb74db884f37937f8838a3e3248dc9ae52e404ce23366cd2
 pasta = Freestyle 3
 capa = 12d2d89a8d6a5e8bac17bd7d2690937aa438b22eddc0cb64f7d7581c01369eb1
 fundo = 50366bea26a6e59cfe35fdee7be1d779f307156a8db53e4d8f1bf2c6a97306e1
+
+[kinect]
+tipo = tema
+nome = Kinect
+autor = Vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = s1909sgs5d0znmd
+tamanho = 1510807
+sha256 = d1f312f4ba70cd6fa43a15068056038ee2eb93971dd61d539349ca5f74f7f028
+pasta = Kinect
+capa = 7a6f039dd323c8fda7781f1e35a5f594e6d120aec2b858a7a3c2bbe5047027f6
+fundo = beb9c1d1dd30ae1ba03a589eefac11883a148f533488abf6526f5208f4f0a996
