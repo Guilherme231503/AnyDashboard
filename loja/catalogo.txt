@@ -1,4 +1,4 @@
-serie = 4
+serie = 5
 
 [aurora]
 tipo = tema
@@ -51,3 +51,29 @@ sha256 = d1f312f4ba70cd6fa43a15068056038ee2eb93971dd61d539349ca5f74f7f028
 pasta = Kinect
 capa = 7a6f039dd323c8fda7781f1e35a5f594e6d120aec2b858a7a3c2bbe5047027f6
 fundo = beb9c1d1dd30ae1ba03a589eefac11883a148f533488abf6526f5208f4f0a996
+
+[metro-v1]
+tipo = tema
+nome = Metro V1
+autor = Vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = 3co5tv89a7d70ux
+tamanho = 1766767
+sha256 = f79c65617431c19a01c59f7458f1dfd63d981668e01aaf1b1558105ce04645ee
+pasta = Metro V1
+capa = 71e5747dafe96f17b3236b97c5ba73510601188bd55939e7caa7c361756667cc
+fundo = e42f5390e607853fab5f76d2b8e6d2d51f66293ac84944bbb4741f6cdee5a987
+
+[metro-v2]
+tipo = tema
+nome = Metro V2
+autor = Vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = rqyidiuq2i6gjeo
+tamanho = 1392087
+sha256 = faec3fda6022cd30a1f667c3ce913227dfc938a9733aa16a56c238cb5a3876ad
+pasta = Metro V2
+capa = f81a5f606090bce7088005f29221f92d2a988219d1e618ffa4bebe5482ceac02
+fundo = 2aa37acf81d96e557a0cbed35b36b81b920c8618e1ca7bd1bf41328258c8c4e4
