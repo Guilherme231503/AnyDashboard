@@ -1,0 +1,25 @@
+# 1.2
+Tema Aurora: a fila de capas com reflexo, as luzes que se movem no fundo e as configurações no painel branco.
+Tema Freestyle 3: quadros azuis e laranja, e as capas viradas para o centro em Meus jogos.
+No Aurora, B escolhe a coleção, Y abre os detalhes, START os ajustes e BACK o menu rápido.
+Os dois temas podem ser baixados na aba Temas do guia.
+A atualização já vem com o endereço do repositório.
+
+# 1.1
+O desenho passou para a placa de vídeo: 60 quadros por segundo e 1920×1080 no Any360, também com a tela parada.
+Os quadros de cada canal da NXE e o brilho do Metro V2 usam as imagens originais do dashboard.
+Cada tema tem o seletor de jogos do dashboard dele: abas nas Blades, painéis em fila na NXE e no Kinect, capas nos dois Metro.
+As trocas de tela foram refeitas quadro a quadro a partir dos dashboards originais: as lâminas que atravessam, os quadros que giram na NXE, a aproximação do Kinect.
+Sons do dashboard original em cada tema, com volume em Aparência.
+Avisos na tela: controle, perfil, conquistas, plugins, jogos que travaram e versão nova.
+Abertura nova: só o logo, com o que está sendo carregado no canto.
+Atualização pelo GitHub, com assinatura, e esta página de novidades.
+Tempo de jogo na página de cada um.
+"Escolher um jogo por mim", no menu Filtrar da lista de jogos.
+As imagens são preparadas sem parar a tela, e as pequenas ficam prontas no disco.
+
+# 1.0
+Temas Blades, NXE, Kinect, Metro V1 e Metro V2.
+Capa, ícone e fundo de cada jogo.
+Gerenciador de arquivos em dois painéis, FTP, DashLaunch e troca de conta.
+Plugins em Lua com abas, configurações e menus no Guia.
