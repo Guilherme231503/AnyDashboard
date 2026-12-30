@@ -1,4 +1,4 @@
-serie = 7
+serie = 8
 
 [aurora]
 tipo = tema
@@ -120,7 +120,7 @@ fundo = 6023b8e71fa468dc3b9272fcf206cce264014c32f74ab3911f608efec24f3782
 [playstation-3]
 tipo = tema
 nome = PlayStation 3
-autor = vexill
+autor = Vexill
 versao = 1.0
 data = 30/12/2026
 mediafire = w3b37kz6nrp0lfj
@@ -181,3 +181,42 @@ sha256 = 9d836dc811c8ddaa2c792942a61ddb3320392e05eff687f9bed64b70902b2422
 pasta = PSP
 capa = 7c8491b9805cf5b59d4777d7161889b62d6ac10f8ea87d18d76d3780397c79c5
 fundo = 8468b01c5ef89b7a4e9a2df3e36453a839e94160779da4af56fa014f247bb21e
+
+[windows-8]
+tipo = tema
+nome = Windows 8
+autor = Vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = wk3kl09czdpda3q
+tamanho = 283477
+sha256 = 45e7405e36e56088eb5e6844b9dce338aeb38390b300fd8142b381dddce50102
+pasta = Windows 8
+capa = 1137e76207c2d4d6dd60b627af38fc7d1782db55041698f19cce04a1087438db
+fundo = c9d33a55e361ce1cee43398993d1f6695f4d07080ea7521238b2d8a380bc2141
+
+[xbox-original]
+tipo = tema
+nome = Xbox Original
+autor = Vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = pjcfa90d1d5avkj
+tamanho = 2465144
+sha256 = f8d5e452f6da991ed51abc0202145ea1e905c960b319e4abd9d719997c50689e
+pasta = Xbox Original
+capa = 6686c2a57dcdbe540943094c9687e7bef069cf389f010455e2a826f58028d563
+fundo = 03ede92eac6db154342fbaddeac51d8b98feefbbc2547581b276f6bdcdae4b3f
+
+[xbox-series]
+tipo = tema
+nome = Xbox Series
+autor = Vexill
+versao = 1.0
+data = 30/12/2026
+mediafire = znm5zu4sq7d0ddp
+tamanho = 433435
+sha256 = 444952c65ed513fbda95639388161cf63416f19b4bd4e750e27a6d706543b05b
+pasta = Xbox Series
+capa = 5bf484a962c8f2d88a3116e4be34c5637ad11eb56807d2b780be8eb8c29ab58e
+fundo = 358fa1faaf39514e1864bf0e5879b48e7f55fe575c19a5b05843a641152b81f3
