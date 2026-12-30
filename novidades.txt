@@ -1,3 +1,20 @@
+# 1.5
+Loja: temas e programas grátis, com capa e descrição, baixados e instalados pelo próprio AnyDashboard. Em cada tema ela tem outra cara.
+Escolha de usuário ao abrir: uma tela própria em cada tema. Em Configurações > Aparência dá para perguntar sempre ou entrar com um perfil fixo.
+Boas-vindas: na primeira vez, um passo a passo escolhe tema, usuário, som, margem da tela e pastas de jogos. Para rever: Configurações > Repetir boas-vindas.
+Foto de perfil: o AnyDashboard mostra a foto da sua conta. Quem não tem uma aparece com o ícone de perfil.
+A pasta Programas, no disco rígido e nos USB, também entra na procura de jogos.
+
+# 1.4
+Informações do jogo: aperte o analógico esquerdo com um jogo escolhido, em qualquer tema, para ver criadora, distribuidora, lançamento, gênero, nota, tamanho em disco e descrição. Y busca na internet o que faltar.
+Tema Xbox Series: fileiras que sobem, atalhos redondos no alto e a arte do jogo no fundo.
+Tema Nintendo Switch: a fila de ícones e os botões redondos.
+Tema Nintendo Wii: tudo são canais; um jogo abre a página dele antes de começar.
+Tema Windows 8: a tela Iniciar com blocos que viram sozinhos, e os jogos numa lista de aplicativos.
+Filtrar os jogos por criadora, distribuidora, gênero ou ano, e ordenar por lançamento, tamanho ou criadora. Os discos extras de um jogo podem ficar escondidos.
+Em Ferramentas: espaço em disco, exportar a lista de jogos, limpar a biblioteca e abrir a bandeja do DVD.
+Plugins: dados completos dos jogos, temperaturas, memória, conquistas, escolha de arquivos e internet, que pede a sua licença para cada site. Dois exemplos novos: Previsão do tempo e Minha coleção.
+
 # 1.3
 Tema Xbox Original: a esfera verde acesa dentro das cascas de vidro, o menu ligado por cabos e a capa do jogo numa lente redonda.
 Ao abrir uma categoria, a câmera entra na esfera; B volta para ela.
