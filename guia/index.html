@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guia do AnyDashboard</title>
+<meta name="claude:search" content="Guia completo do AnyDashboard, um dashboard próprio para Xbox 360 com RGH ou JTAG: temas, instalação, jogos, arquivos, configurações, avisos, atualização e como fazer plugins em Lua. As imagens foram tiradas de um emulador.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121512);--ink:light-dark(#1b211a,#eef2ea);--soft:light-dark(#566052,#a9b4a3);--line:light-dark(#d5dbd0,#30382d);--pane:light-dark(#eef3e6,#1b211a);--green:#8cc220;--link:light-dark(#3f6b00,#b6e35a);--code:#141a14}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,"Noto Sans",sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,5vw,68px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3{line-height:1.1;font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px);margin:0 0 14px}
+h2{font-size:clamp(27px,3.4vw,38px);margin:0 0 14px}
+h3{font-size:20px;margin:30px 0 8px}
+p,ul,ol{max-width:68ch;margin:0 0 14px}
+li{margin-bottom:6px}
+a{color:var(--link)}
+img{max-width:100%;height:auto;display:block}
+.top{background:#0b0d0b;color:#f3f7ee;padding-bottom:0}
+.top p{color:#c4cdbd}
+.warn{background:var(--green);color:#101500;font-weight:600;padding:12px max(5vw,16px)}
+.warn span{display:block;max-width:1180px;margin:auto}
+.blades{display:flex;gap:4px;height:clamp(300px,44vw,560px);margin-top:28px}
+.blades button{flex:1;border:0;padding:0;margin:0;position:relative;overflow:hidden;cursor:pointer;font:600 18px/1.2 "Segoe UI",system-ui,sans-serif;color:#fff;text-align:left;transition:flex-grow .45s cubic-bezier(.2,.8,.2,1);border-radius:14px 14px 0 0}
+.blades button[aria-pressed=true]{flex-grow:13}
+.blades img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left center;opacity:0;transition:opacity .3s}
+.blades button[aria-pressed=true] img{opacity:1}
+.blades b{position:absolute;left:50%;bottom:20px;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);white-space:nowrap}
+.blades button[aria-pressed=true] b{writing-mode:initial;transform:none;left:16px;bottom:16px;background:#000b;padding:8px 14px;border-radius:99px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav div{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px);max-width:1290px;margin:auto}
+nav a{flex:none;padding:14px 10px;text-decoration:none;color:var(--ink)}
+nav a:hover{color:var(--link)}
+.pane{background:var(--pane)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,56px);align-items:start}
+figure{margin:0 0 22px}
+figure img{border-radius:8px;width:100%}
+figcaption{font-size:14px;color:var(--soft);margin-top:7px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:22px;margin-top:22px}
+.scroll{overflow-x:auto}
+.get{display:inline-block;background:var(--green);color:#101500;font-weight:600;text-decoration:none;padding:11px 20px;border-radius:99px;margin:2px 0 12px}
+.get:hover{background:#a3dc33}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:9px 14px 9px 0;border-bottom:1px solid var(--line)}
+th{font-weight:600}
+kbd{display:inline-block;min-width:26px;text-align:center;font:600 14px/1.7 "Segoe UI",system-ui,sans-serif;border:1px solid var(--line);border-radius:99px;padding:0 8px;background:var(--bg)}
+code{font:.9em/1.5 Consolas,"Cascadia Mono",monospace;overflow-wrap:anywhere}
+pre{overflow-x:auto;background:var(--code);color:#e6efdc;padding:18px 20px;border-radius:8px;margin:0 0 18px;font-size:14px}
+pre code{overflow-wrap:normal;font-size:14px}
+pre i{color:#8fa383;font-style:normal}
+.stop{border:2px solid var(--green);border-radius:8px;padding:16px 20px;margin:20px 0;max-width:760px}
+.stop p:last-child{margin:0}
+footer{background:#0b0d0b;color:#c4cdbd;font-size:15px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.blades button[aria-pressed=true]{flex-grow:7}.blades{height:340px}table{font-size:15px}.stack thead{display:none}.stack tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:600}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top band">
+<div class="in">
+<h1>Guia do AnyDashboard</h1>
+<p>Um dashboard próprio para o Xbox 360 com RGH ou JTAG e para o emulador Any360. São sete temas, e cada um traz o seletor de jogos e as trocas de tela do dashboard em que se baseia. Aurora e Freestyle 3 estão em <a style="color:#b6e35a" href="#temas">Temas</a>, prontos para baixar.</p>
+<div class="blades" id="blades">
+<button style="background:#17857a" aria-pressed="true"><img src="img/aurora.jpg" alt="Tema Aurora: capas em fila sobre luzes azuis e roxas, com o reflexo no chão"><b>Aurora</b></button>
+<button style="background:#c97a08" aria-pressed="false"><img src="img/freestyle.jpg" alt="Tema Freestyle 3: quadros azuis e laranja em fila sobre um chão laranja"><b>Freestyle 3</b></button>
+<button style="background:#4f9f35" aria-pressed="false"><b>Blades</b></button>
+<button style="background:#7d9a12" aria-pressed="false"><b>NXE</b></button>
+<button style="background:#3f8f1f" aria-pressed="false"><b>Kinect</b></button>
+<button style="background:#4b4f4b" aria-pressed="false"><b>Metro V1</b></button>
+<button style="background:#107c10" aria-pressed="false"><b>Metro V2</b></button>
+</div>
+</div>
+</header>
+<div class="warn"><span>Todas as imagens desta página foram tiradas de um emulador (Any360), não de um Xbox 360 de verdade. No console a aparência e a velocidade podem ser diferentes.</span></div>
+<nav aria-label="Partes do guia"><div>
+<a href="#temas">Temas</a><a href="#instalar">Instalar</a><a href="#controles">Controles</a><a href="#jogos">Jogos</a><a href="#imagens">Capas</a><a href="#arquivos">Arquivos</a><a href="#config">Configurações</a><a href="#avisos">Avisos</a><a href="#atualizar">Atualizar</a><a href="#plugins">Fazer plugins</a><a href="#problemas">Problemas</a>
+</div></nav>
+
+<section class="band pane" id="temas"><div class="in">
+<h2>Baixe os temas Aurora e Freestyle 3</h2>
+<p>Estes dois podem ser baixados aqui porque os fundos, os ícones e os sons deles foram desenhados para o AnyDashboard, com as medidas e os movimentos dos dashboards originais.</p>
+<div class="two">
+<div>
+<figure><img src="img/aurora-ajustes.jpg" alt="Configurações no tema Aurora: painel branco com coluna cinza e o item escolhido em verde-água"><figcaption>As configurações no Aurora. Imagem de emulador.</figcaption></figure>
+<h3>Aurora</h3>
+<p>O início já é a fila de capas, com reflexo no chão e as luzes que se movem no fundo. <kbd>B</kbd> escolhe a coleção, <kbd>X</kbd> abre a lista de jogos, <kbd>Y</kbd> mostra os detalhes, <kbd>START</kbd> abre os ajustes e <kbd>BACK</kbd> abre o menu rápido.</p>
+<a class="get" href="baixar/AnyDashboard-tema-Aurora.zip" download>Baixar Aurora (312 KB)</a>
+</div>
+<div>
+<figure><img src="img/freestyle-ajustes.jpg" alt="Página Aparência no tema Freestyle 3: painel preto com a linha escolhida em verde"><figcaption>As configurações no Freestyle 3. Imagem de emulador.</figcaption></figure>
+<h3>Freestyle 3</h3>
+<p>Canais na vertical e quadros azuis e laranja em fila. Em <strong>Meus jogos</strong>, as capas ficam viradas para o centro, como num corredor. Direita e esquerda andam pelas capas; cima, baixo, <kbd>LB</kbd> e <kbd>RB</kbd> trocam a coleção.</p>
+<a class="get" href="baixar/AnyDashboard-tema-Freestyle-3.zip" download>Baixar Freestyle 3 (642 KB)</a>
+</div>
+</div>
+<h3>Como instalar um tema</h3>
+<ol>
+<li>Extraia o zip. Dentro dele há uma pasta <code>Temas</code>.</li>
+<li>Copie essa pasta por cima da <code>Temas</code> que fica ao lado do <code>default.xex</code>, por FTP ou pendrive. Os outros temas não são tocados.</li>
+<li>No AnyDashboard, abra <strong>Configurações &gt; Aparência &gt; Tema</strong> e escolha.</li>
+</ol>
+<p>Estes temas precisam do AnyDashboard 1.2 ou mais novo.</p>
+<!--site--><h3>Ainda não tem o AnyDashboard?</h3>
+<p>Este zip traz o programa, os dois temas, os plugins de exemplo e este guia.</p>
+<a class="get" href="baixar/AnyDashboard-publico.zip" download>Baixar AnyDashboard 1.2 (3,3 MB)</a><!--/site-->
+<h3>Blades, NXE, Kinect e Metro</h3>
+<p>Estes não têm download: usam a arte da Microsoft. Eles são montados no seu PC, a partir dos dashboards que você já tem.</p>
+</div></section>
+
+<section class="band" id="instalar"><div class="in">
+<h2>Instale numa pasta e teste antes de trocar o que abre ao ligar</h2>
+<div class="stop"><p><strong>Ainda não foi testado num console real.</strong> Tudo aqui foi conferido no emulador. Mantenha o seu dashboard atual instalado e não coloque o AnyDashboard para abrir ao ligar até ver que ele funciona no seu console.</p></div>
+<div class="two">
+<div>
+<h3>No console (RGH ou JTAG)</h3>
+<ol>
+<li>Extraia o zip no PC.</li>
+<li>Copie a pasta <code>AnyDashboard</code> para <code>Hdd:\AnyDashboard</code>, por FTP ou pendrive. Num pendrive, ela também funciona no próprio lugar.</li>
+<li>Pelo Aurora, Freestyle ou XeXMenu, abra <code>Hdd:\AnyDashboard\default.xex</code>.</li>
+<li>Em <strong>Configurações &gt; Biblioteca</strong>, diga onde ficam os seus jogos. Ele já procura nas pastas <code>Games</code> e <code>Jogos</code> do HD e dos pendrives.</li>
+</ol>
+<h3>Abrir ao ligar</h3>
+<p>Depois de testar, edite o <code>launch.ini</code> do DashLaunch:</p>
+<pre><code>[Paths]
+Default = Hdd:\AnyDashboard\default.xex</code></pre>
+<p>Para desfazer, volte a linha ao caminho que estava lá. Guarde uma cópia do arquivo original.</p>
+</div>
+<div>
+<h3>Botão no Guia da Microsoft (opcional)</h3>
+<p>O plugin <code>AnyDashGuia.xex</code> põe um botão <strong>AnyDashboard</strong> na aba principal do Guia original. Ele precisa ficar na mesma pasta do <code>default.xex</code>. No <code>launch.ini</code>, use uma posição livre:</p>
+<pre><code>[Plugins]
+plugin3 = Hdd:\AnyDashboard\AnyDashGuia.xex</code></pre>
+<p>Se algo der errado, apague a linha por FTP ou crie um arquivo vazio <code>AnyDashGuia.off</code> na mesma pasta. O plugin não convive com o Nova, do Aurora, que troca a tela inteira do Guia.</p>
+<h3>No emulador Any360</h3>
+<p>Nada a instalar: use o menu <strong>Iniciar AnyDashboard</strong> ou o botão <strong>AnyDashboard</strong> do Guia.</p>
+</div>
+</div>
+<div class="shots">
+<figure><img src="img/abertura.jpg" alt="Abertura: o nome AnyDashboard no centro, sobre fundo preto, e o texto do carregamento no canto inferior esquerdo"><figcaption>A abertura mostra no canto o que está sendo carregado. Qualquer botão pula. Imagem de emulador.</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band pane" id="controles"><div class="in">
+<h2>Os botões são quase os mesmos em todos os temas</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Botão</th><th>O que faz</th></tr></thead>
+<tbody>
+<tr><td><kbd>A</kbd> e <kbd>B</kbd></td><td>Abrir e voltar</td></tr>
+<tr><td><kbd>LB</kbd> e <kbd>RB</kbd></td><td>Trocar de aba na tela inicial. Na lista de jogos, trocar de grupo ou de filtro</td></tr>
+<tr><td><kbd>X</kbd></td><td>Na tela inicial, trocar de tema. Num jogo ou arquivo, abrir as opções dele</td></tr>
+<tr><td><kbd>Y</kbd></td><td>Na tela inicial, procurar. Na lista de jogos, filtrar. Nos arquivos, marcar</td></tr>
+<tr><td><kbd>START</kbd></td><td>Menu rápido, com os menus que os plugins acrescentam</td></tr>
+<tr><td>Apertar o analógico direito</td><td>Guardar uma captura da tela em <strong>Ferramentas &gt; Capturas de tela</strong></td></tr>
+<tr><td><kbd>BACK</kbd> + <kbd>START</kbd></td><td>Segurar interrompe um plugin que não termina</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band" id="jogos"><div class="in">
+<h2>Cada tema tem o próprio seletor de jogos</h2>
+<p>Blades mostra uma lista com abas e um cartão do jogo. NXE e Kinect põem os grupos em painéis, um atrás do outro. Os dois Metro mostram uma grade de capas. No Aurora há uma fila de capas no início e uma lista com a capa ao lado; no Freestyle 3, as capas ficam viradas para o centro. O <em>My Games</em> original do Metro é um aplicativo que só abre pela internet, então essa grade é uma aproximação.</p>
+
+<div class="two">
+<div>
+<h3>O que entra na lista</h3>
+<ul>
+<li>Pastas com <code>default.xex</code> nas pastas de jogos</li>
+<li>Jogos instalados e do Arcade, em <code>Content\0000000000000000</code></li>
+<li>O disco na bandeja</li>
+</ul>
+<p>Imagens ISO não entram: extraia o jogo para uma pasta.</p>
+</div>
+<div>
+<h3>As opções de um jogo (<kbd>X</kbd>)</h3>
+<p>Favoritar, trocar capa, ícone e fundo, ver conquistas, cuidar dos jogos salvos, ver detalhes e tempo de jogo, renomear, ocultar e abrir a pasta. No menu Filtrar, <strong>Escolher um jogo por mim</strong> sorteia um.</p>
+</div>
+</div>
+
+</div></section>
+
+<section class="band pane" id="imagens"><div class="in">
+<h2>Três imagens por jogo: capa, ícone e fundo</h2>
+<p>Elas ficam na pasta <code>Capas</code> e levam o código do jogo (Title ID), que aparece em <strong>Detalhes</strong>.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Arquivo</th><th>Imagem</th><th>Tamanho</th></tr></thead>
+<tbody>
+<tr><td><code>545407F2.png</code></td><td>Capa da caixa, em pé</td><td>337 × 480 ou maior</td></tr>
+<tr><td><code>545407F2-icone.png</code></td><td>Ícone quadrado</td><td>64 × 64 ou maior</td></tr>
+<tr><td><code>545407F2-hero.png</code></td><td>Fundo grande, deitado</td><td>1280 × 720</td></tr>
+</tbody></table></div>
+<p style="margin-top:16px">No jogo, <kbd>X</kbd> e <strong>Capa, ícone e fundo</strong> escolhe um PNG do HD ou do pendrive. <strong>Ferramentas &gt; Imagens que faltam</strong> lista os jogos incompletos. No Any360 as imagens são preenchidas sozinhas.</p>
+</div></section>
+
+<section class="band" id="arquivos"><div class="in">
+<h2>O gerenciador de arquivos usa dois painéis</h2>
+<div class="two">
+<div>
+<p>Abra uma pasta de cada lado e copie de um para o outro. Esquerda e direita trocam de painel, <kbd>Y</kbd> marca vários itens e <kbd>X</kbd> abre as opções: copiar, recortar, apagar, renomear, criar pasta, extrair ZIP, instalar pacotes e ver propriedades.</p>
+<h3>Pela rede (FTP)</h3>
+<p>Em <strong>Ferramentas &gt; Servidor FTP</strong>, a tela mostra o endereço para usar no PC. A porta é 21, e o usuário e a senha são <code>xbox</code>. Mude os dois no <code>config.ini</code>:</p>
+<pre><code>ftp_usuario = meu_nome
+ftp_senha = outra_senha</code></pre>
+<p>O servidor só funciona com essa tela aberta. O FTP não protege a senha nem os arquivos no caminho, então use só na rede de casa.</p>
+</div>
+
+</div>
+</div></section>
+
+<section class="band pane" id="config"><div class="in">
+<h2>Tudo se ajusta em Configurações</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Página</th><th>O que tem</th></tr></thead>
+<tbody>
+<tr><td>Aparência</td><td>Tema, aba inicial, animações (originais, rápidas ou desligadas), efeitos ao vivo, fundo dos jogos, sons, avisos, abertura, hora, margem para TVs que cortam a imagem e contador de quadros</td></tr>
+<tr><td>Console</td><td>Idioma e região, tela, som, relógio, desligamento, Kinect e teclado, padrões de jogo do perfil</td></tr>
+<tr><td>Biblioteca</td><td>Pastas de jogos, filtro e ordem</td></tr>
+<tr><td>Plugins</td><td>Ligar, desligar, recarregar e configurar cada um</td></tr>
+<tr><td>Conta</td><td>Entrar, trocar de perfil, sair e escolher quem entra ao ligar</td></tr>
+<tr><td>Armazenamento</td><td>Jogos salvos, conteúdo extra e atualizações</td></tr>
+<tr><td>Ferramentas</td><td>FTP, opções do DashLaunch, imagens que faltam, capturas, temperaturas, verificação de pastas e registro</td></tr>
+<tr><td>Atualização</td><td>Versão nova, novidades e volta à versão anterior</td></tr>
+<tr><td>Energia</td><td>Reiniciar ou desligar</td></tr>
+</tbody></table></div>
+<p style="margin-top:16px">A resolução, o controle dos pais e o acerto da hora continuam nas configurações originais do console.</p>
+
+<h3>Acelerar pela GPU (experimental, só no console)</h3>
+<p>No emulador a placa de vídeo é sempre usada. No console, o padrão é desenhar com o processador, que é mais lento e por isso começa com efeitos desligados e animações rápidas. A opção em <strong>Aparência</strong> liga a placa de vídeo e precisa do arquivo <code>Temas\gpu.bin</code>. Se a tela travar, desligue e ligue o console: ele volta sozinho ao modo comum.</p>
+</div></section>
+
+<section class="band" id="avisos"><div class="in">
+<h2>Os avisos aparecem no mesmo formato do console</h2>
+<div class="two">
+<div>
+<ul>
+<li>Controle conectado ou desconectado, com o quarto do anel daquele jogador aceso</li>
+<li>Conectado como o seu perfil</li>
+<li>Conquista desbloqueada</li>
+<li>Plugins carregados e plugins com erro</li>
+<li>Jogo que travou</li>
+<li>AnyDashboard atualizado</li>
+</ul>
+<p>As conquistas são avisadas quando você volta do jogo para o AnyDashboard. No console, "travou" é uma suposição: o aviso aparece se o jogo fechou em menos de 20 segundos. No Any360, o emulador informa quando o jogo parou por erro.</p>
+<p>Para desligar: <strong>Aparência &gt; Avisos</strong>.</p>
+</div>
+
+</div>
+</div></section>
+
+<section class="band pane" id="atualizar"><div class="in">
+<h2>A atualização vem do GitHub e só entra se estiver assinada</h2>
+<div class="two">
+<div>
+<ol>
+<li>Abra <strong>Configurações &gt; Atualização</strong>.</li>
+<li>Em <strong>Repositório</strong>, confira o endereço, no formato <code>usuario/repositorio</code>.</li>
+<li>Escolha <strong>Procurar atualização</strong>.</li>
+</ol>
+<p>O programa baixa a versão por conexão segura, confere a assinatura e o arquivo e só então troca. Uma versão sem a assinatura certa é recusada. Temas, plugins, capas e configurações não mudam.</p>
+<p><strong>Voltar à versão anterior</strong> recoloca o programa que estava instalado antes. <strong>Novidades</strong> conta o que mudou em cada versão.</p>
+</div>
+
+</div>
+</div></section>
+
+<section class="band" id="plugins"><div class="in">
+<h2>Um plugin é um arquivo de texto em Lua</h2>
+<p>Crie <code>Plugins\placar.lua</code> com o Bloco de Notas, salvo em UTF-8, e copie para a pasta do AnyDashboard. Este exemplo está completo: acrescenta uma aba, uma página de configurações e uma opção no menu dos jogos.</p>
+<div class="two">
+<div>
+<pre><code><i>-- como ele aparece na lista de plugins</i>
+scriptTitle = "Placar"
+scriptAuthor = "Seu nome"
+scriptVersion = "1.0"
+scriptDescription = "Conta vitórias e sorteia quem começa."
+scriptIcon = "estrela"
+
+<i>-- a aba nova, com dois botões</i>
+Dash.AddTab{
+  name = "Placar",
+  items = function()
+    return {
+      { title = "Vitórias: " .. Dash.GetSetting("vitorias", 0),
+        text = "Aperte A para somar uma.", icon = "estrela",
+        action = function()
+          Dash.SetSetting("vitorias", Dash.GetSetting("vitorias", 0) + 1)
+          Dash.Notify("Mais uma vitória!")
+        end },
+      { title = "Quem começa?", text = "Sorteia um jogador.", icon = "jogo",
+        action = function()
+          Dash.Notify("Começa o jogador " ..
+            math.random(1, Dash.GetSetting("jogadores", 2)))
+        end },
+    }
+  end
+}
+
+<i>-- a página em Configurações &gt; Plugins &gt; Placar</i>
+Dash.AddSettings{
+  name = "Opções do placar",
+  items = {
+    { title = "Jogadores", type = "slider", key = "jogadores",
+      min = 2, max = 4, step = 1, default = 2 },
+    { title = "Zerar", type = "button",
+      action = function() Dash.SetSetting("vitorias", 0) end },
+  }
+}
+
+<i>-- uma opção no menu de cada jogo (botão X)</i>
+Dash.AddGameAction("Marcar vitória neste jogo", function(jogo)
+  Dash.SetSetting("vitorias", Dash.GetSetting("vitorias", 0) + 1)
+  Dash.Notify("Vitória em " .. jogo.Name)
+end)</code></pre>
+</div>
+<div>
+
+<h3>Testar e corrigir</h3>
+<p>Depois de mudar o arquivo, abra <strong>Plugins</strong> e aperte <kbd>Y</kbd>: todos recarregam sem fechar o dashboard. <kbd>X</kbd> liga e desliga um. Se houver erro, a linha aparece ali mesmo e em <strong>Ferramentas &gt; Registro</strong>. O que você escreve com <code>print</code> vai para o mesmo registro.</p>
+</div>
+</div>
+<h3>O que um plugin pode acrescentar</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Função</th><th>Onde aparece</th></tr></thead>
+<tbody>
+<tr><td><code>Dash.AddTab{name=, items=}</code></td><td>Aba na tela inicial. No tema Blades, um item da lâmina Marketplace</td></tr>
+<tr><td><code>Dash.AddSettings{name=, items=}</code></td><td>Página em Configurações &gt; Plugins</td></tr>
+<tr><td><code>Dash.AddGuideMenu{name=, items=}</code></td><td>No Any360, aba do Guia sobre qualquer jogo. Dentro do AnyDashboard, item do menu do START. No Guia da Microsoft, num console, não aparece</td></tr>
+<tr><td><code>Dash.AddGameAction(nome, função)</code></td><td>Opção no menu de cada jogo. A função recebe o jogo</td></tr>
+<tr><td><code>Dash.AddFilter(nome, função)</code></td><td>Filtro da biblioteca. Devolva <code>true</code> para mostrar o jogo</td></tr>
+<tr><td><code>Dash.AddSorter(nome, função)</code></td><td>Ordem da biblioteca. Recebe dois jogos e devolve <code>true</code> se o primeiro vem antes</td></tr>
+<tr><td><code>function main()</code></td><td>Um script que roda ao ser aberto, como os do Aurora</td></tr>
+</tbody></table></div>
+<h3>Os campos de um item</h3>
+<p><code>items</code> é uma lista, ou uma função que devolve uma. Com a função, a lista é refeita cada vez que a tela é montada, e os textos ficam atuais.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Campo</th><th>Para quê</th></tr></thead>
+<tbody>
+<tr><td><code>title</code>, <code>text</code></td><td>Nome e explicação</td></tr>
+<tr><td><code>icon</code>, <code>cover</code></td><td>Ícone do tema (<code>jogo</code>, <code>disco</code>, <code>pasta</code>, <code>estrela</code>, <code>relogio</code>, <code>config</code>) ou um PNG; imagem que ocupa o quadro inteiro</td></tr>
+<tr><td><code>type</code></td><td><code>button</code> (padrão), <code>toggle</code>, <code>slider</code>, <code>choice</code> ou <code>text</code></td></tr>
+<tr><td><code>action</code></td><td>Função chamada quando o botão é escolhido</td></tr>
+<tr><td><code>key</code>, <code>default</code></td><td>Guarda o valor sozinho com esse nome; valor inicial</td></tr>
+<tr><td><code>min</code>, <code>max</code>, <code>step</code>, <code>unit</code></td><td>Limites, passo e unidade do <code>slider</code></td></tr>
+<tr><td><code>values</code></td><td>As opções do <code>choice</code></td></tr>
+<tr><td><code>onChange</code></td><td>Função chamada com o valor novo</td></tr>
+</tbody></table></div>
+<h3>Outras funções</h3>
+<ul>
+<li><code>Dash.GetSetting(chave, padrão)</code> e <code>Dash.SetSetting(chave, valor)</code> guardam dados do plugin</li>
+<li><code>Dash.Notify(texto)</code> mostra um aviso; <code>Dash.Clock()</code> dá a hora</li>
+<li><code>Dash.Games()</code> devolve os jogos, com <code>Name</code>, <code>TitleId</code>, <code>Path</code>, <code>Favorite</code>, <code>Plays</code>, <code>LastPlayed</code> e outros</li>
+<li><code>Dash.Launch(jogo ou caminho)</code> abre um programa</li>
+<li><code>Dash.SetTheme(nome)</code> e <code>Dash.GetTheme()</code></li>
+<li><code>Dash.ReadFile</code>, <code>Dash.WriteFile</code> e <code>Dash.ListFolder</code> usam arquivos. Os caminhos começam com <code>game:\</code>, <code>hdd:\</code> ou <code>usb0:\</code></li>
+<li><code>Script.ShowMessageBox</code>, <code>ShowPopupList</code> e <code>ShowKeyboard</code> funcionam como no Aurora</li>
+</ul>
+<p>A linguagem é Lua 5.2, sem corrotinas, <code>io</code> e <code>os</code>. Plugins não acessam a internet. A lista completa está em <code>Plugins\LEIA-ME.md</code>. Um plugin pode ler e apagar arquivos do console, então instale só os de quem você confia.</p>
+</div></section>
+
+<section class="band pane" id="problemas"><div class="in">
+<h2>Se algo não funcionar</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>O que acontece</th><th>O que fazer</th></tr></thead>
+<tbody>
+<tr><td>As telas aparecem só em texto</td><td>Falta a pasta <code>Temas</code> ao lado do <code>default.xex</code></td></tr>
+<tr><td>A imagem está cortada nas bordas</td><td>Aumente <strong>Aparência &gt; Margem da tela</strong></td></tr>
+<tr><td>Está lento no console</td><td>Desligue <strong>Efeitos ao vivo</strong>, ponha <strong>Animações</strong> em rápidas ou experimente <strong>Acelerar pela GPU</strong></td></tr>
+<tr><td>Um jogo não aparece</td><td>Confira a pasta em <strong>Biblioteca</strong>, e veja se ele está oculto ou se há um filtro ligado</td></tr>
+<tr><td>A atualização diz que não há nada publicado</td><td>O nome do repositório está errado, ou ele é privado</td></tr>
+<tr><td>Uma opção impede de abrir</td><td>Apague o <code>config.ini</code> por FTP ou pendrive: tudo volta ao padrão, e os jogos e as capas ficam</td></tr>
+<tr><td>O dashboard fecha sozinho</td><td>O motivo fica em <code>dash.log</code>, na pasta do AnyDashboard</td></tr>
+</tbody></table></div>
+</div></section>
+
+<footer class="band"><div class="in"><p>Projeto independente, sem ligação com a Microsoft. Xbox 360 é marca dela. As imagens desta página foram tiradas do emulador Any360. Aurora é da Team Phoenix e Freestyle Dash é da Team FSD; os temas com esses nomes são homenagens, sem ligação com elas. Os temas montados no PC a partir dos dashboards originais usam a arte deles: não os redistribua.</p></div></footer>
+<script>
+{
+const all=[...document.querySelectorAll('#blades button')];
+for(const b of all)b.addEventListener('click',()=>all.forEach(o=>o.setAttribute('aria-pressed',o===b)));
+}
+</script>
+</body>
+</html>
