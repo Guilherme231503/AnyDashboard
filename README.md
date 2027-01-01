@@ -2,11 +2,11 @@
 
 Dashboard próprio para o Xbox 360 com RGH ou JTAG. Este repositório guarda a versão que o programa baixa em **Configurações > Atualização**.
 
-Versão atual: 1.9. O que mudou está em [novidades.txt](novidades.txt).
+Versão atual: 2.0. O que mudou está em [novidades.txt](novidades.txt).
 
 ## Baixar
 
-- [AnyDashboard completo](guia/baixar/AnyDashboard-publico.zip): o programa, os doze temas livres e o guia
+- [AnyDashboard completo](guia/baixar/AnyDashboard-publico.zip): o programa, os catorze temas livres e o guia
 - [Tema Aurora](guia/baixar/AnyDashboard-tema-Aurora.zip)
 - [Tema Freestyle 3](guia/baixar/AnyDashboard-tema-Freestyle-3.zip)
 - [Tema Xbox Original](guia/baixar/AnyDashboard-tema-Xbox-Original.zip)
@@ -19,6 +19,8 @@ Versão atual: 1.9. O que mudou está em [novidades.txt](novidades.txt).
 - [Tema PlayStation 5](guia/baixar/AnyDashboard-tema-PlayStation-5.zip)
 - [Tema PSP](guia/baixar/AnyDashboard-tema-PSP.zip)
 - [Tema PS Vita](guia/baixar/AnyDashboard-tema-PS-Vita.zip)
+- [Tema Sega Dreamcast](guia/baixar/AnyDashboard-tema-Sega-Dreamcast.zip)
+- [Tema Nintendo GameCube](guia/baixar/AnyDashboard-tema-Nintendo-GameCube.zip)
 
 ![Tema Aurora](guia/img/aurora.jpg)
 
@@ -44,12 +46,16 @@ Versão atual: 1.9. O que mudou está em [novidades.txt](novidades.txt).
 
 ![Tema PS Vita](guia/img/vita.jpg)
 
+![Tema Sega Dreamcast](guia/img/dreamcast.jpg)
+
+![Tema Nintendo GameCube](guia/img/gamecube.jpg)
+
 ![Loja no tema Nintendo Switch](guia/img/loja.jpg)
 
 As imagens foram tiradas do emulador Any360. O programa ainda não foi testado num console de verdade.
 
-Os jogos que aparecem nas telas dos temas mais novos são inventados. Os fundos, ícones e sons desses doze temas são desenho próprio, e a letra é a Cantarell (SIL Open Font License). Os temas Blades, NXE, Kinect e Metro não estão aqui: usam a arte da Microsoft e são montados no PC de cada um.
+As capas de jogos que aparecem nas telas dos temas são das editoras deles e só mostram como cada tema fica. Os fundos, ícones e sons desses catorze temas são desenho próprio, e a letra é a Cantarell (SIL Open Font License). Os temas Blades, NXE, Kinect e Metro não estão aqui: usam a arte da Microsoft e são montados no PC de cada um.
 
-Projeto independente, sem ligação com a Microsoft, a Nintendo, a Sony, a Team Phoenix ou a Team FSD.
+Projeto independente, sem ligação com a Microsoft, a Nintendo, a Sony, a Sega, a Team Phoenix ou a Team FSD.
 
 © 2027 Vexill
