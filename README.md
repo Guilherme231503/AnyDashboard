@@ -2,7 +2,7 @@
 
 Dashboard próprio para o Xbox 360 com RGH ou JTAG. Este repositório guarda a versão que o programa baixa em **Configurações > Atualização**.
 
-Versão atual: 2.0. O que mudou está em [novidades.txt](novidades.txt).
+Versão atual: 2.0.1. O que mudou está em [novidades.txt](novidades.txt).
 
 ## Baixar
 

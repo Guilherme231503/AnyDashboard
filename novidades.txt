@@ -1,8 +1,16 @@
+# 2.0.1
+Tema novo: Sega Dreamcast, com objetos que boiam e os jogos como discos que giram.
+Tema novo: Nintendo GameCube, com um cubo de vidro que vira a cada escolha e a tela que gira junto.
+Os dois mudam tudo: início, Meus jogos, loja, escolha de usuário, boas-vindas, trocas de tela e sons.
+As prévias de todos os temas foram refeitas: mostram a tela de verdade, com jogos, e são mais nítidas.
+Loja: jogos de dois discos. O conteúdo do disco de instalação vai sozinho para a pasta do console, e só o disco do jogo vira o programa.
+
 # 2.0
 Tema novo: Sega Dreamcast, com objetos que boiam e os jogos como discos que giram.
 Tema novo: Nintendo GameCube, com um cubo de vidro que vira a cada escolha e a tela que gira junto.
 Os dois mudam tudo: início, Meus jogos, loja, escolha de usuário, boas-vindas, trocas de tela e sons.
 As prévias de todos os temas foram refeitas: mostram a tela de verdade, com jogos, e são mais nítidas.
+Loja: jogos de dois discos. O conteúdo do disco de instalação vai sozinho para a pasta do console, e só o disco do jogo vira o programa.
 
 # 1.9
 Loja: programas e jogos agora vêm direto do GitHub. Os grandes chegam em partes de até 2 GB, e o console junta tudo sozinho.
